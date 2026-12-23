@@ -1,5 +1,9 @@
 # zlead — harvesting the longshot premium, but only when the lead is established
 
+> **Note added on 2026-12-23.** The taker fee was confirmed on chain on 2026-06-29 (see `tools/refee_paper.py`).
+> Statements below that the 0.07 fee is never charged are outdated, and so are the returns computed without it,
+> including section 10. The overall result is in the [README](../README.md).
+
 *Explanatory document, June 2026. Paper trading: everything is wired read-only to the public
 APIs.*
 

@@ -1,0 +1,26 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: market-maker
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: market-maker/go.mod
+          cache-dependency-path: market-maker/go.sum
+      - run: go test -race ./...
+  dashboard-and-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: node webdash_assets/app/format.test.mjs
+      - name: Python syntax check
+        run: python3 -m compileall -q .

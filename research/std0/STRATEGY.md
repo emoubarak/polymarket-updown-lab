@@ -34,5 +34,5 @@ The machine, every window (btc-5m = 64% of its volume, then btc-15m 20%, eth/sol
 
 ## The 3 constraints to replicate it
 1. **Self-submittable wallet** (mint without relayer quota) → a Gnosis Safe or factory proxy (see ARCHITECTURE).
-2. **Low latency** (no pickoff on fast 5m) → sub-second polling + spot-anchoring. Colocation next to the CLOB would help further but is not permitted from France.
+2. **Low latency** (no pickoff on fast 5m) → sub-second polling + spot-anchoring. Colocation next to the CLOB would help further but is not permitted from my jurisdiction.
 3. **Capital** (big neutral blocks) → std0 runs $2500 blocks; the 5-share CLOB minimum is negligible only at that scale.

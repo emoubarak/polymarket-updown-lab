@@ -84,4 +84,4 @@ is directional session-luck). **~75% of profit = the daily rebate.** The whole s
      the per-window trading is genuinely ~neutral (both outcomes +), accepting a smaller rebate pool; and/or
   2. Scaling the block (finer neutrality) + speeding the re-quote (sub-second) + spot-anchoring to cut
      pickoff — i.e. actually matching std0's machine before touching btc-5m at size.
-  Colocation would be the next step for latency, but it is not permitted from France.
+  Colocation would be the next step for latency, but it is not permitted from my jurisdiction.

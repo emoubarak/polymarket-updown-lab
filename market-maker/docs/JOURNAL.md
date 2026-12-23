@@ -205,7 +205,7 @@ Three structural walls combine against a small participant:
 
 Strict delta-neutral MM becomes viable only from Polymarket's colocation
 servers, where quotes can be re-pulled before being picked off. Colocation
-is not permitted from France, so it was never implemented in this project.
+is not permitted from my jurisdiction, so it was never implemented in this project.
 
 ### Levers analysed
 

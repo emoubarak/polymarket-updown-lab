@@ -20,7 +20,7 @@ Notes from the std0 analysis (2026-06-28).
 11. **The inventory cap must gate asks AND bids** (not just bids) — otherwise the asks drain one side → directional drift.
 12. **Neutrality requires a BIG block**: min-5-shares = directional steps of 5-10 shares. On a block of a few dozen sets that is a large share of inventory; on std0's $2500 it is 0.4% → neutral. The granularity argument is arithmetic; it says nothing about adverse selection.
 13. **5m vs 15m**: std0 does 64% of its volume on 5m — that's where the rebate is. 15m is easier (less pickoff, fewer on-chain ops) but carries a smaller pool. The right comparison needs 5m + latency (fast poll, spot-anchoring) + a quota-free wallet.
-14. **Latency**: btc-5m moves 5.4¢/3s, so a 2-3s poll leaves stale quotes exposed to pickoff. Sub-second polling is the baseline; colocation is not permitted from France.
+14. **Latency**: btc-5m moves 5.4¢/3s, so a 2-3s poll leaves stale quotes exposed to pickoff. Sub-second polling is the baseline; colocation is not permitted from my jurisdiction.
 
 ## The open question
 **Adverse selection vs rebate: is it net-positive for a small replica?** std0 proves it is positive AT ITS SCALE; whether a small, slower execution keeps the spread ≈ breakeven is not established here.

@@ -34,5 +34,5 @@ Replicate the std0 architecture:
 
 Delta-neutral market making on a 5-minute binary is latency-bound and would
 need colocation next to the venue (see the structural analysis in
-`docs/JOURNAL.md`). Colocation is not permitted from France, so it was never
+`docs/JOURNAL.md`). Colocation is not permitted from my jurisdiction, so it was never
 implemented.

@@ -84,8 +84,8 @@ Constraints:
   $2500 block).
 - **Fees:** taker fee 0.07·p(1−p)·shares IS charged on-chain (both frames); **maker fee = 0**. Rebate returns
   ~20% of the taker fee. Per-trade cost ≈ half-spread (~0.5¢) + fee − rebate.
-- **Latency:** /book round-trip measured ~22ms from Dublin vs ~72ms from Morocco. Matters for 5m fills, not the
-  core edge. (Colocation is not permitted from France.)
+- **Latency:** /book round-trip measured ~22ms from Dublin vs ~72ms from my own connection. Matters for 5m fills, not the
+  core edge. (Colocation is not permitted from my jurisdiction.)
 
 ## 5. THE key execution insight: stay neutral by OFFLOADING the residual
 
