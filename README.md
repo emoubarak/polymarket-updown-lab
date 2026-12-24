@@ -30,6 +30,22 @@ The taker fee (`0.07 * p * (1 - p)` per share) was first thought not to be charg
 transaction receipts, and the paper ledgers were recomputed (`tools/refee_paper.py`). Older notes written before that
 correction still say fees are zero.
 
+## Scope
+
+- Owns: the research, the paper-trading runners, their dashboard and a Go market maker.
+- Does not: offer a profitable strategy, investment advice or maintenance. The project is archived.
+
+## Data sources
+
+External pages checked 2026-12-24.
+
+- Markets, order books and wallet activity: Polymarket's [Gamma, CLOB and Data APIs](https://docs.polymarket.com/api-reference/introduction). [Public data and authenticated trading](https://docs.polymarket.com/api-reference/authentication) are separate.
+- Oracle price (market maker): the code reads `ws-live-data.polymarket.com` without credentials. The current [RTDS documentation](https://docs.polymarket.com/market-data/websocket/rtds) describes another endpoint that requires authentication. The old one was not retested.
+- Exchange prices: [Binance](https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints) (paper trading and market maker), Bitstamp (market maker; its documentation page could not be read).
+- Latency tools: Binance, Bitstamp, [Coinbase](https://docs.cdp.coinbase.com/exchange/websocket-feed/overview), [Kraken](https://docs.kraken.com/api/docs/websocket-v2/trade), [OKX](https://www.okx.com/docs-v5/en/) and [Bybit](https://bybit-exchange.github.io/docs/v5/ws/connect) public feeds.
+- On-chain checks: public Polygon RPC endpoints (their terms were not checked).
+- Placing real orders is restricted by country: France, among others, is [close-only](https://docs.polymarket.com/api-reference/geoblock), and the [terms](https://polymarket.com/tos) forbid getting around it with a VPN.
+
 ## Layout
 
 ```
