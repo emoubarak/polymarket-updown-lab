@@ -1,14 +1,23 @@
-# Polymarket Up/Down Lab
+<div align="center">
 
-A research codebase, for developers interested in prediction markets, that tests whether Polymarket's crypto "Up or
-Down" markets (5 and 15 minute windows) can be traded at an edge. Result: no tradable edge after fees.
+# polymarket-updown-lab
 
-[![tests](https://github.com/emoubarak/polymarket-updown-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/emoubarak/polymarket-updown-lab/actions/workflows/tests.yml)
+**Paper-trading & out-of-sample research on Polymarket 5m/15m crypto prediction markets (Python engine + Go market maker). Verdict: no tradable edge after fees.**
 
-> Archived on 2026-11-24: no longer developed or run.
+[![Tests](https://github.com/emoubarak/polymarket-updown-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/emoubarak/polymarket-updown-lab/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-3a9bff)](LICENSE)
+![Status: Research Snapshot](https://img.shields.io/badge/status-archived%20research-999)
 
-The figures below come from paper trading: simulated fills against public market data. Nothing here is investment
-advice.
+<p>
+  <a href="#findings">Findings</a> ·
+  <a href="#layout">Layout</a>
+</p>
+
+</div>
+
+---
+
+> Archived research snapshot (2026-11-24). All figures come from paper trading against public market data. Nothing here is investment advice.
 
 ## Findings
 
