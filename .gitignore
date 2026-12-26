@@ -9,3 +9,6 @@ history/
 # stray 20MB PostScript blob accidentally dropped in the root — safe to `rm`
 statistics
 py-clob-client-v2/
+
+CLAUDE.md
+.claude/
